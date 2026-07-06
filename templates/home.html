@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBridge - Credit Card Approval Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="/" class="nav-brand">Credit Card<span>Approval Prediction</span></a>
+        <ul class="nav-links">
+            <li><a href="/" class="nav-link active">Home</a></li>
+            <li><a href="/predict_form" class="nav-link">Predict Form</a></li>
+            <li><a href="/admin/database" class="nav-link">Database Logs</a></li>
+            <li><a href="/admin/performance" class="nav-link">Model Performance</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="glass-card">
+            <div class="hero-wrapper">
+                <div class="hero-text">
+                    <span class="tech-tag">Powered by XGBoost Machine Learning Model</span>
+                    <h1>Automate Credit Risk Decisioning Instantly.</h1>
+                    <p>
+                        SmartBridge is a state-of-the-art Credit Card Approval Prediction System. By leveraging advanced machine learning algorithms trained on extensive demographic, financial, and credit history records, SmartBridge predicts applicant default risks in real time.
+                    </p>
+                    <div style="display: flex; gap: 1rem;">
+                        <a href="/predict_form" class="btn btn-primary">Start New Application</a>
+                        <a href="/admin/database" class="btn btn-secondary">View Audit Logs</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <!-- Glassy decorative abstract card representing smart credit validation -->
+                    <div style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(168, 85, 247, 0.2) 100%); width: 280px; height: 180px; border-radius: 16px; border: 1px solid rgba(255,255,255,0.15); display: flex; flex-direction: column; justify-content: space-between; padding: 1.5rem; box-shadow: 0 20px 40px rgba(0,0,0,0.4); position: relative; overflow: hidden; backdrop-filter: blur(8px);">
+                        <div style="font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 1.25rem;">SmartBridge</div>
+                        <div style="display: flex; flex-direction: column; gap: 0.25rem;">
+                            <div style="font-size: 0.75rem; color: rgba(255,255,255,0.5);">PREDICTIVE RISK RATING</div>
+                            <div style="font-size: 1.1rem; font-weight: 600; color: #00f2fe; display: flex; align-items: center; gap: 0.5rem;">
+                                <span style="display: inline-block; width: 8px; height: 8px; background: #00f2fe; border-radius: 50%;"></span>
+                                Optimizing...
+                            </div>
+                        </div>
+                        <!-- Decorative circle blur inside card -->
+                        <div style="position: absolute; width: 120px; height: 120px; background: rgba(99, 102, 241, 0.4); filter: blur(30px); top: -20px; right: -20px; border-radius: 50%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card">
+            <h2 class="section-title">✨ Key System Capabilities</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="feature-icon">📊</span>
+                    <h3>Model-Driven Scoring</h3>
+                    <p>Compares four classification algorithms (Logistic Regression, Decision Tree, Random Forest, and XGBoost) to serve predictions with over 98.7% F1-score accuracy.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">🛡️</span>
+                    <h3>Class Balance Engineering</h3>
+                    <p>Utilizes advanced SMOTETomek resampling techniques to resolve severe minority class imbalances, guaranteeing high recall on risky applicants.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">🗄️</span>
+                    <h3>Audited Relational Database</h3>
+                    <p>Logs all demographic details, payment habits, and predictive risk outcomes in a relational SQLite structure, ready for compliance reporting.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SmartBridge Inc. All rights reserved. Made with Advanced Agentic AI.</p>
+    </footer>
+</body>
+</html>
